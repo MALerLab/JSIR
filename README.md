@@ -26,6 +26,16 @@ The three layers of annotation (beats, chord, and structure) are aligned to the 
 - `audio/`: The collected WAV audio files are to be put here, named as `{youtube_id}.wav`.
 - `lead_sheets.json` provides high-level information and the chord progression for each standard.
 - `metadata.json` provides further details for individual recordings, including MusicBrainz and YouTube IDs that pin down the exact version.
+- `splits/`: Contains the exact splits and folds used for downstream experiments reported in the paper.
+
+## Agreement Study
+We asked two external jazz musicians to revise the chord labels on five randomly selected songs (2HBYEuso6Yc, 7xikVWnJVgc, BA7z-4hZJuQ, NZIE5yNwt0E, q--eHmrmgwE) to conduct an elementary agreement study on the annotations. The table below lists agreement on two levels: **Full Chord** strictly evaluates all three elements of the Harte notation (root, quality, and extensions); **Chord Quality** only evaluates for root and quality. Percentages are calcaulated through corresponding audio duration.
+
+|   | Full Chord | Chord Quality |
+| :-- | --: | --: |
+| Musician 1 | 89.3% | 95.1% |
+| Musician 2 | 94.1% | 98.8% |
+| Total | 91.7% | 97.0% |
 
 ## Tools
 - [JSIR Browser](https://jsir-browser.onrender.com) is a web app for browsing the dataset's contents alongside audio. When visiting the website, please expect up to ~50 seconds of warmup as the hosting provider puts the app under hibernation with inactivity.
